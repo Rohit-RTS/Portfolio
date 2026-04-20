@@ -1,0 +1,93 @@
+/* SECTION */
+.education {
+  padding: 60px 20px;
+}
+
+/* MAIN BOX */
+.education-box {
+  max-width: 1000px;
+  margin: auto;
+
+  padding: 30px;
+  border-radius: 20px;
+
+  background: linear-gradient(135deg, #0f0f1a, #1a1a2e);
+  border: 1px solid rgba(123, 97, 255, 0.2);
+
+  box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+}
+
+/* TITLE */
+.edu-title {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: white;
+}
+
+.edu-title span {
+  background: linear-gradient(90deg, #7b61ff, #b06cff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* GRID (IMPORTANT FOR LESS SPACE) */
+.edu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+/* CARD */
+.edu-card {
+  padding: 15px;
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  color: white;
+
+  transition: 0.3s ease;
+}
+
+.edu-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(123, 97, 255, 0.4);
+}
+
+/* HEADINGS */
+.edu-card h3 {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #b06cff;
+}
+
+/* TEXT */
+.edu-card p {
+  font-size: 12px;
+  color: rgba(255,255,255,0.7);
+  margin: 3px 0;
+  line-height: 1.4;
+}
+
+/* LINKS */
+.edu-card a {
+  color: #7b61ff;
+  text-decoration: none;
+}
+
+.edu-card a:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .edu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .education-box {
+    padding: 20px;
+  }
+}
